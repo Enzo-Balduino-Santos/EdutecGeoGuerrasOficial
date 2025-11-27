@@ -1,0 +1,85 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+main {
+  background-image: url(./fundoC.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: calc(100svh - 95px - 290px);
+  background-position-y: 85%;
+  margin-block: 4rem;
+}
+
+
+.elementos {
+    height: calc(100svh - 95px - 290px);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    background: #0c0f0f;
+    padding: 5rem;
+    padding-block: 2rem;
+    border-radius: 1rem;
+}
+
+.input-box {
+    border-bottom: 3px solid #FFF;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+input {
+    background: none;
+    border: none;
+}
+
+h1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+h2{
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+button{
+padding: 15px;
+padding-inline: 165px;
+justify-content: center;
+align-items: center;
+display: flex;
+margin-inline: auto;
+border-radius: 15px;
+margin-top: 1rem;
+margin-bottom: 1rem;
+font-family: 'Roboto-Serif', serif;
+font-weight: bold;
+font-size: 1.5rem;
+
+a{
+    text-decoration: none;
+color: #0c0f0f;
+}
+}
+
+.rato{  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto-Serif', serif;
+    color: gray;
+    a{
+        text-decoration: none;
+        color: white;
+        margin-left: 0.5rem;
+    }
+}
