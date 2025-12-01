@@ -2,6 +2,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  color: #FFF;
 }
 main {
   background-image: url(./fundoC.svg);
@@ -9,7 +10,10 @@ main {
   background-repeat: no-repeat;
   height: calc(100svh - 95px - 290px);
   background-position-y: 85%;
-  margin-block: 4rem;
+   min-height: 80vh; /* AUMENTA A ÁREA DA IMAGEM */
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
 }
 
 

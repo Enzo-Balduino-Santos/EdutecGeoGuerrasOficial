@@ -1,3 +1,7 @@
+* {
+    color: white;
+}
+
 .elementos {
     background: url(./fundo.svg) no-repeat;
     height: calc(100svh - 95px - 290px);
@@ -5,6 +9,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    min-height: 70vh;
 }
 
 section {
